@@ -1,0 +1,6 @@
+{
+  "name": "Nagaa General Store",
+  "description": "Your Local Store, Delivered to Your Door — Village grocery storefront, order tracking, store admin console, and delivery partner portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

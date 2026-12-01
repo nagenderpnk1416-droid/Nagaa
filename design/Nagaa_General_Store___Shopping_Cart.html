@@ -1,0 +1,512 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nagaa General Store — Shopping Cart</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b6d025c8b0e28bd9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#436648',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4EDC6',
+        'light-on-secondary-container': '#14371D',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#A9D0AB',
+        'dark-on-secondary': '#14371D',
+        'dark-secondary-container': '#2E5134',
+        'dark-on-secondary-container': '#C4EDC6',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Telugu:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "Instrument Sans", "Noto Sans Telugu", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Service Area & Language Bar -->
+    <div class="bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+          <span class="font-label text-label-md" data-i18n="topNotice" data-design-text-token="label-md">
+            Home Delivery Available Only in Our Village • Chevella &amp; Chevunt Mandal
+          </span>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-flex items-center gap-1 font-label text-label-md text-light-on-primary-container" data-i18n="freeDelivery">
+            Free delivery above ₹499
+          </span>
+          <div class="inline-flex items-center rounded-full bg-light-primary-container p-0.5 border border-light-on-primary-container/30" role="group" aria-label="Language toggle">
+            <button type="button" id="lang-en" onclick="setLanguage(&#39;en&#39;)" class="px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+              English
+            </button>
+            <button type="button" id="lang-te" onclick="setLanguage(&#39;te&#39;)" class="px-2.5 py-0.5 rounded-full text-light-on-primary hover:text-light-on-primary-container font-label text-label-md transition-colors duration-state-change ease-state-change">
+              తెలుగు
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="../customer-home/CustomerHome.html" class="flex items-center gap-gutter-sm">
+          <div class="w-11 h-11 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">storefront</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-i18n="storeName" data-design-text-token="title-lg">
+              NAGAA GENERAL STORE
+            </span>
+            <span class="font-body text-label-md text-light-on-surface-variant" data-i18n="tagline" data-design-text-token="label-md">
+              Your Local Store, Delivered to Your Door
+            </span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span class="hidden sm:inline-flex items-center gap-1.5 h-10 px-3 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+            <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+            <span class="font-label text-label-md">Chevella Village</span>
+          </span>
+          <a href="../common-login/CommonLogin.html" class="inline-flex items-center justify-center gap-1.5 h-10 px-4 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span class="font-label text-label-lg" data-i18n="loginBtn" data-design-text-token="label-lg">Login</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Cart Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-lg md:py-gutter-xl flex flex-col gap-section">
+
+      <!-- Page Heading -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-i18n="cartHeading" data-design-text-token="headline-lg">
+              Your Shopping Cart
+            </h1>
+            <p id="cart-subtitle" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              4 items in your basket • Chevella Village delivery
+            </p>
+          </div>
+          <a href="../customer-home/CustomerHome.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span class="font-label text-label-lg whitespace-nowrap" data-i18n="continueBtn" data-design-text-token="label-lg">Continue Shopping</span>
+          </a>
+        </div>
+
+        <!-- Cart Grid: Items List + Order Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left: Cart Items Table / Cards -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <div id="cart-items-container" class="flex flex-col gap-gutter-md">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Right: Total & Checkout Summary -->
+          <aside class="lg:col-span-4 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-i18n="billTitle" data-design-text-token="headline-md">Bill Details</h2>
+
+            <div id="free-delivery-banner" class="p-gutter-sm rounded-md bg-success-container text-on-success-container flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+              <span class="font-label text-label-md">You unlocked FREE village delivery!</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface-variant">Items Subtotal</span>
+                <span id="summary-subtotal" class="font-body text-body-md text-light-on-surface tabular-nums">₹545</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface-variant">Total MRP Savings</span>
+                <span id="summary-savings" class="font-label text-label-md text-success tabular-nums">-₹90</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface-variant">Delivery Charge</span>
+                <span id="summary-delivery" class="font-label text-label-md text-success tabular-nums">FREE</span>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span class="font-title text-title-lg text-light-on-surface">Total Amount</span>
+                <span id="summary-total" class="font-title text-title-lg text-light-primary tabular-nums">₹545</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <a id="checkout-link" href="../customer-checkout/CustomerCheckoutTracking.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-i18n="proceedBtn" data-design-text-token="label-lg">Proceed to Checkout</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../customer-home/CustomerHome.html" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:border-light-primary transition-colors duration-state-change ease-state-change font-label text-label-lg" data-i18n="continueBtn">
+                Continue Shopping
+              </a>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- Quick Add More Essentials -->
+      <section aria-labelledby="quick-add-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="quick-add-heading" class="font-headline text-headline-md text-light-on-surface" data-i18n="quickAddTitle" data-design-text-token="headline-md">
+          Forgot Anything? Quick Add Essentials
+        </h2>
+        <div id="quick-add-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-md text-light-on-surface-variant">
+          Nagaa General Store • Chevella &amp; Chevunt Mandal, Telangana
+        </span>
+        <span class="font-body text-body-md text-light-on-surface-variant">
+          Home Delivery Available Only in Our Village
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="29b0c97a3e7b6899===../../images/prod_sona_rice.jpg|||30e563198172212b===../../images/prod_toor_dal.jpg|||3ebb2e2c3980e090===../../images/prod_sunflower_oil.jpg|||5a50d2cc4069b5ed===../../images/prod_tea_powder.jpg|||6d6e1c397022e131===../../images/prod_biscuits.jpg|||cf81131801bf30fd===../../images/prod_milk_dairy.jpg">
+    const catalog = {
+      p1: { id: 'p1', name: 'Sona Masoori Rice', teName: 'సోనా మసూరి బియ్యం', brand: 'Sri Bhagyalakshmi', unit: '5 kg', mrp: 360, price: 310, image: 'https://lh3.googleusercontent.com/aida/ALJJyrC6ZcLmHMvZ4r_oLj26wUOqWyhmxoKvjnIoSSoJfZmR3cdxZ04oWcnzF8qJP5U6RIOTkLTcednWungyXUvCmibJUaxv8gAuxQLeFRvFbXlN7SajJw2E2ZY8dOsq8dT6jGyL9ImojXlEAfvbuoz_LlgXSE-uk-k6m1N1z7D4S5BC_0T_EP_VThuuwal8tllOv7mzn2X8cEURJGEWwZYVQ8LZlgLcDA77NLC76oVldxTe1WlNF06L7C5Q' },
+      p2: { id: 'p2', name: 'Unpolished Toor Dal', teName: 'కంది పప్పు', brand: 'Nagaa Fresh', unit: '1 kg', mrp: 195, price: 165, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCThF-iAbtyqaMTGaxFP60k5vOuBdEydaSIZuzwHJXBhbMzRI4qA0Zp-hMwbrtZjlpG0mNvC-7Xm4SQWVIeEqi9KF5RghwipXXYeZbs07Ya7U5G51zlkd-1ti2ot4M2CJtwEJ3gEULEmVcO7mLOBIG8nWrIBO7qQ2FeGe62obI92B46YPZKG1gSjUuCLaqowICuUZaAjIR7mmIcuwM-8w4ZPnJvL28ow9ziseWXyrXcY4QDivllkA' },
+      p3: { id: 'p3', name: 'Refined Sunflower Oil', teName: 'సన్‌ఫ్లవర్ వంట నూనె', brand: 'Freedom Gold', unit: '1 L', mrp: 160, price: 138, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBJ1cc0CMvjUAUbRHK-Y4fdV1z9zoPPueYt1GdhaX5HxfaSmFalokdU59K1xOmnCj46u9FQL7Nf05THvhKc_dH-YKLa1a7NxV_04ZltDDlOkzn7XTux1yMNKj3ctXedSZlYYiBgM9CSzlKo2imG2Oc3Y9wjFD1WztF6nboAtQ2hICEBxtrUcgxRrC4MCxAGXhUavtHL6tVCgVktq094-CQlTIJuTssa1PKCLT23JD7eQCfrB7hiQ5QLGshVOQ' },
+      p5: { id: 'p5', name: 'Assam Leaf Tea Powder', teName: 'అస్సాం టీ పొడి', brand: 'Chakra Gold', unit: '250 g', mrp: 145, price: 125, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAucQY0-LMfpycof3AHo3FOqNFAvadZmoQbhWEVgUXUBc5S_ZX6OY_WhcN8Q7tFJrItHt4FRmQn1D5Agz5kemOlsu-sfNLaARgp_GrN-rzk7monUNj76nwW6FBaWAfceTQu2IpOHiMefve7q5OJvxUqGjArxd4X53Oeam_XeWpitTp2RSQlcWjYUSAtY6ShSsA5xZ6bhrcu6cSgGeNPuZawr7EAiky9k2bgQSH8K5jJxICFx5gq4fe_IQ' },
+      p6: { id: 'p6', name: 'Butter Cream Biscuits', teName: 'బటర్ బిస్కెట్లు', brand: 'Britannia', unit: '200 g', mrp: 40, price: 35, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCUoTpwOJLlKAiYx9xbFF3mqyTmSldh3QA_qnWTwdazRDdz6O6V1Y3tgCCdXUZpGYuUXYEFRoecrgIgP9USNw6ZjioeAHN_CZ16Z_8HzKAEK8eS-a6BTp3sbxSowDFR8q406Ap7LX6khytY4Xyl80_s9lXVID2dEgdVo06Rm7xi1NFAH5Mfd1qYnErL8GX3C6e-G7MrSfLzWFaTiI_of3DEAhOyALuyBSMEXcIUpYvJs7QOrXDw5A' },
+      p7: { id: 'p7', name: 'Fresh Village Milk & Curd', teName: 'తాజా పాలు & పెరుగు', brand: 'Vijaya Dairy', unit: '500 ml', mrp: 34, price: 32, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCMkZNyKHmBF5X_p9HP2hZAIPiH5Bh3hT2QJVa0rucYMbKVjgBpO5jmmC773LSjUoyMkkew31fvJTCFN-30IeU8RdWWmASL8T-hhYQamH4iHkZyhTgcmbAfxZtPne2_GDo-KC4WUzNI8Ug3egh3lxeEhZ3sbY-2rhCOxJA_g_IYvqWkOEz6oqGay7l3lGfwZRX-hqNcbMAq09YvrHIoSWWyPPOLtCt4Vt26Ve7_GVLz327G5sY6NiaR' }
+    };
+
+    let cart = [
+      { id: 'p1', qty: 1 },
+      { id: 'p2', qty: 1 },
+      { id: 'p6', qty: 2 }
+    ];
+
+    const quickAddIds = ['p3', 'p5', 'p7', 'p1'];
+
+    const i18n = {
+      en: {
+        topNotice: 'Home Delivery Available Only in Our Village • Chevella & Chevunt Mandal',
+        freeDelivery: 'Free delivery above ₹499',
+        storeName: 'NAGAA GENERAL STORE',
+        tagline: 'Your Local Store, Delivered to Your Door',
+        loginBtn: 'Login',
+        cartHeading: 'Your Shopping Cart',
+        continueBtn: 'Continue Shopping',
+        billTitle: 'Bill Details',
+        proceedBtn: 'Proceed to Checkout',
+        quickAddTitle: 'Forgot Anything? Quick Add Essentials'
+      },
+      te: {
+        topNotice: 'మా గ్రామంలో మాత్రమే హోమ్ డెలివరీ అందుబాటులో ఉంది • చేవెళ్ల మండలం',
+        freeDelivery: '₹499 పైగా ఆర్డర్లకు ఉచిత డెలివరీ',
+        storeName: 'నాగా జనరల్ స్టోర్',
+        tagline: 'మీ స్థానిక దుకాణం, మీ ఇంటి వద్దకే డెలివరీ',
+        loginBtn: 'లాగిన్',
+        cartHeading: 'మీ షాపింగ్ కార్ట్',
+        continueBtn: 'షాపింగ్ కొనసాగించండి',
+        billTitle: 'బిల్ వివరాలు',
+        proceedBtn: 'చెక్అవుట్‌కు వెళ్లండి',
+        quickAddTitle: 'ఏదైనా మర్చిపోయారా? త్వరగా జోడించండి'
+      }
+    };
+
+    let currentLang = 'en';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const enBtn = document.getElementById('lang-en');
+      const teBtn = document.getElementById('lang-te');
+      if (lang === 'en') {
+        enBtn.className = 'px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+        teBtn.className = 'px-2.5 py-0.5 rounded-full text-light-on-primary hover:text-light-on-primary-container font-label text-label-md transition-colors duration-state-change ease-state-change';
+      } else {
+        teBtn.className = 'px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+        enBtn.className = 'px-2.5 py-0.5 rounded-full text-light-on-primary hover:text-light-on-primary-container font-label text-label-md transition-colors duration-state-change ease-state-change';
+      }
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang][key]) el.textContent = i18n[lang][key];
+      });
+      renderCart();
+      renderQuickAdd();
+    }
+
+    function updateQty(id, delta) {
+      const idx = cart.findIndex(c => c.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      renderCart();
+    }
+
+    function removeItem(id) {
+      cart = cart.filter(c => c.id !== id);
+      renderCart();
+    }
+
+    function addQuickItem(id) {
+      const existing = cart.find(c => c.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ id, qty: 1 });
+      renderCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cart-items-container');
+      let subtotal = 0;
+      let mrpTotal = 0;
+      let totalQty = 0;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-display-lg text-light-on-surface-variant" aria-hidden="true">shopping_cart</span>
+            <p class="font-title text-title-lg text-light-on-surface">Your cart is empty</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Add groceries from the quick-add list below or return to the store.</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = cart.map(item => {
+          const p = catalog[item.id];
+          const itemSub = p.price * item.qty;
+          subtotal += itemSub;
+          mrpTotal += p.mrp * item.qty;
+          totalQty += item.qty;
+          return `
+            <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <img src="${p.image}" alt="${p.name}" class="w-20 h-20 rounded-md object-cover bg-light-surface-container-low shrink-0">
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-on-surface-variant">${p.brand} • ${p.unit}</span>
+                  <h3 class="font-title text-title-md text-light-on-surface">${currentLang === 'te' ? p.teName : p.name}</h3>
+                  <div class="flex items-baseline gap-2">
+                    <span class="font-title text-title-md text-light-on-surface tabular-nums">₹${p.price}</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums">₹${p.mrp}</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between sm:justify-end gap-gutter-lg">
+                <div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-low">
+                  <button type="button" onclick="updateQty('${p.id}', -1)" aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center font-label text-label-lg hover:text-light-primary">-</button>
+                  <span class="w-8 text-center font-label text-label-md tabular-nums">${item.qty}</span>
+                  <button type="button" onclick="updateQty('${p.id}', 1)" aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center font-label text-label-lg hover:text-light-primary">+</button>
+                </div>
+
+                <div class="text-right min-w-20">
+                  <p class="font-label text-label-md text-light-on-surface-variant">Subtotal</p>
+                  <p class="font-title text-title-lg text-light-on-surface tabular-nums">₹${itemSub}</p>
+                </div>
+
+                <button type="button" onclick="removeItem('${p.id}')" aria-label="Remove ${p.name}" class="p-2 rounded-full text-light-error hover:bg-light-error-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      const savings = Math.max(0, mrpTotal - subtotal);
+      const deliveryFee = subtotal === 0 || subtotal >= 499 ? 0 : 20;
+      const finalTotal = subtotal + deliveryFee;
+
+      document.getElementById('cart-subtitle').textContent = `${totalQty} item${totalQty === 1 ? '' : 's'} in your basket • Chevella Village delivery`;
+      document.getElementById('summary-subtotal').textContent = '₹' + subtotal;
+      document.getElementById('summary-savings').textContent = '-₹' + savings;
+      document.getElementById('summary-delivery').textContent = deliveryFee === 0 ? 'FREE' : '₹' + deliveryFee;
+      document.getElementById('summary-total').textContent = '₹' + finalTotal;
+
+      const banner = document.getElementById('free-delivery-banner');
+      if (subtotal >= 499) {
+        banner.className = 'p-gutter-sm rounded-md bg-success-container text-on-success-container flex items-center gap-gutter-xs';
+        banner.innerHTML = `<span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span><span class="font-label text-label-md">You unlocked FREE village delivery!</span>`;
+      } else {
+        const needed = 499 - subtotal;
+        banner.className = 'p-gutter-sm rounded-md bg-warning-container text-on-warning-container flex items-center gap-gutter-xs';
+        banner.innerHTML = `<span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span><span class="font-label text-label-md">Add ₹${needed} more for FREE delivery.</span>`;
+      }
+    }
+
+    function renderQuickAdd() {
+      const grid = document.getElementById('quick-add-grid');
+      grid.innerHTML = quickAddIds.map(id => {
+        const p = catalog[id];
+        return `
+          <div class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-sm justify-between">
+            <img src="${p.image}" alt="${p.name}" class="w-14 h-14 rounded-md object-cover bg-light-surface-container-low shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate">${currentLang === 'te' ? p.teName : p.name}</p>
+              <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">${p.unit} • ₹${p.price}</p>
+            </div>
+            <button type="button" onclick="addQuickItem('${p.id}')" class="px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-light-primary hover:text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change shrink-0">
+              + Add
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    renderCart();
+    renderQuickAdd();
+  </script>
+
+
+</body></html>
